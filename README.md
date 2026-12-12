@@ -6,7 +6,7 @@ Aplikasi console untuk mengelola postingan dan komentar media sosial menggunakan
 
 ## Anggota Kelompok
     1. Jenny Salsabila - 103032500122 (Kelas : IT-49-01)
-    2. Ranindya Amalia Syahira - 103032500122 (Kelas : IT-49-01)
+    2. Ranindya Amalia Syahira - 103032500020 (Kelas : IT-49-01)
 
 ## Fitur
 - **Post:** tambah, hapus (beserta komentarnya), cari berdasarkan ID, tampilkan, update caption, like.
