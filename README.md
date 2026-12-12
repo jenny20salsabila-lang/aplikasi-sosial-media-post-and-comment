@@ -15,7 +15,7 @@ Aplikasi console untuk mengelola postingan dan komentar media sosial menggunakan
 - Memori dibebaskan lewat `clearAll()` sebelum program berakhir.
 
 ## Struktur Data
-cpp
+```cpp
 struct Comment {
     int idComment;
     string username;
@@ -31,7 +31,7 @@ struct Post {
     adrComment firstComment;
     adrPost next;
 };
-
+```
 
 `adrPost` dan `adrComment` adalah pointer hasil `typedef`. Parent List diawali pointer `firstPost`.
 
