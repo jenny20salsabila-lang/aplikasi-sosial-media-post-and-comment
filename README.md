@@ -15,7 +15,7 @@ Aplikasi berbasis console untuk mengelola postingan dan komentar media sosial me
 - Mencari Post berdasarkan ID.
 - Menampilkan seluruh Post.
 - Memperbarui caption Post.
-- Menambahkan jumlah Likes pada Post.
+- Menambahkan 1 Likes pada Post.
 
 ### 2. Pengelolaan Comment
 - Menambahkan Comment pada Post yang dipilih dengan ID otomatis.
@@ -23,7 +23,7 @@ Aplikasi berbasis console untuk mengelola postingan dan komentar media sosial me
 - Mencari Comment berdasarkan ID pada Post tertentu.
 - Menampilkan seluruh Comment pada Post yang dipilih.
 - Memperbarui isi Comment.
-- Menambahkan jumlah Likes pada Comment.
+- Menambahkan 1 Likes pada Comment.
 
 ### 3. Tampilan dan Statistik
 - Menampilkan seluruh Post beserta Comment masing-masing.
@@ -43,6 +43,8 @@ Program menggunakan Multi Linked List dengan model List to List, yaitu:
 
 Deklarasi struktur data yang digunakan:
 ```cpp
+#include <string>
+using namespace std;
 typedef struct Comment* adrComment;
 typedef struct Post* adrPost;
 
